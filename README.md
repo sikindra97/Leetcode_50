@@ -232,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/sikindra97/Leetcode_50/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/sikindra97/Leetcode_50/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/sikindra97/Leetcode_50/tree/master/0070-climbing-stairs) |
+| [0319-bulb-switcher](https://github.com/sikindra97/Leetcode_50/tree/master/0319-bulb-switcher) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/sikindra97/Leetcode_50/tree/master/1344-angle-between-hands-of-a-clock) |
 | [1925-count-square-sum-triples](https://github.com/sikindra97/Leetcode_50/tree/master/1925-count-square-sum-triples) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/sikindra97/Leetcode_50/tree/master/2125-number-of-laser-beams-in-a-bank) |
@@ -603,4 +604,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0127-word-ladder](https://github.com/sikindra97/Leetcode_50/tree/master/0127-word-ladder) |
 | [0752-open-the-lock](https://github.com/sikindra97/Leetcode_50/tree/master/0752-open-the-lock) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/sikindra97/Leetcode_50/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
